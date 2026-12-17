@@ -1,122 +1,121 @@
 {
   "health": {
     "ge_ch": {
-      "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778168+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778168+01:00",
-      "last_status": "warning",
-      "duration_ms": 13295,
+      "last": 2,
+      "updated_at": "2026-12-17T15:24:03.616727+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616727+01:00",
+      "last_status": "ok",
+      "duration_ms": 912,
       "source_field": "ge.ch",
-      "raw_last": 0,
-      "last_healthy_at": "2026-12-16T19:01:14.546339+01:00",
-      "last_success_at": "2026-12-16T19:01:14.546339+01:00",
-      "main_last": 0,
+      "raw_last": 95,
+      "last_healthy_at": "2026-12-17T15:24:03.616727+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616727+01:00",
+      "main_last": 2,
       "review_last": 0,
-      "unique_last": 0,
-      "last_error": "Erreur fetch https://www.ge.ch/offres-emploi-etat-geneve/liste-offres (tentative 1): 406 Client Error: Not Acceptable for url: https://www.ge.ch/offres-emploi-etat-geneve/liste-offres | Erreur fetch https://www.ge.ch/offres-emploi-etat-geneve/liste-offres (tentative 2): 406 Client Error: Not Acceptable for url: https://www.ge.ch/offres-emploi-etat-geneve/liste-offres | Erreur fetch https://www.ge.ch/offres-emploi-etat-geneve/liste-offres (tentative 3): 406 Client Error: Not Acceptable for url: h"
+      "unique_last": 2
     },
     "ville_geneve": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778058+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778058+01:00",
+      "updated_at": "2026-12-17T15:24:03.616751+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616751+01:00",
       "last_status": "filtered",
-      "duration_ms": 1317,
+      "duration_ms": 1065,
       "source_field": "geneve.ch",
-      "raw_last": 15,
-      "last_healthy_at": "2026-12-17T02:00:26.778058+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778058+01:00",
+      "raw_last": 16,
+      "last_healthy_at": "2026-12-17T15:24:03.616751+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616751+01:00",
       "main_last": 0,
       "review_last": 0,
       "unique_last": 0
     },
     "museums": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778083+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778083+01:00",
+      "updated_at": "2026-12-17T15:24:03.616761+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616761+01:00",
       "last_status": "filtered",
-      "duration_ms": 1531,
+      "duration_ms": 1296,
       "source_field": "museums.ch",
       "raw_last": 20,
-      "last_healthy_at": "2026-12-17T02:00:26.778083+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778083+01:00",
+      "last_healthy_at": "2026-12-17T15:24:03.616761+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616761+01:00",
       "main_last": 0,
       "review_last": 0,
       "unique_last": 0
     },
     "vaud": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778091+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778091+01:00",
+      "updated_at": "2026-12-17T15:24:03.616768+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616768+01:00",
       "last_status": "filtered",
-      "duration_ms": 1998,
+      "duration_ms": 1588,
       "source_field": "offres-emploi.vd.ch",
-      "raw_last": 72,
-      "last_healthy_at": "2026-12-17T02:00:26.778091+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778091+01:00",
+      "raw_last": 76,
+      "last_healthy_at": "2026-12-17T15:24:03.616768+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616768+01:00",
       "main_last": 0,
       "review_last": 0,
       "unique_last": 0
     },
     "unige": {
       "last": 2,
-      "updated_at": "2026-12-17T02:00:26.778097+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778097+01:00",
+      "updated_at": "2026-12-17T15:24:03.616774+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616774+01:00",
       "last_status": "ok",
-      "duration_ms": 2304,
+      "duration_ms": 1607,
       "source_field": "jobs.unige.ch",
       "raw_last": 86,
-      "last_healthy_at": "2026-12-17T02:00:26.778097+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778097+01:00",
+      "last_healthy_at": "2026-12-17T15:24:03.616774+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616774+01:00",
       "main_last": 2,
       "review_last": 0,
       "unique_last": 2
     },
     "ville_nyon": {
       "last": 1,
-      "updated_at": "2026-12-17T02:00:26.778102+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778102+01:00",
+      "updated_at": "2026-12-17T15:24:03.616786+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616786+01:00",
       "last_status": "ok",
-      "duration_ms": 2569,
+      "duration_ms": 2272,
       "source_field": "nyon.ch",
       "raw_last": 18,
-      "last_healthy_at": "2026-12-17T02:00:26.778102+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778102+01:00",
+      "last_healthy_at": "2026-12-17T15:24:03.616786+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616786+01:00",
       "main_last": 1,
       "review_last": 0,
       "unique_last": 1
     },
     "ecolint": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778106+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778106+01:00",
+      "updated_at": "2026-12-17T15:24:03.616780+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616780+01:00",
       "last_status": "filtered",
-      "duration_ms": 895,
+      "duration_ms": 847,
       "source_field": "ecolint.ch",
       "raw_last": 1,
-      "last_healthy_at": "2026-12-17T02:00:26.778106+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778106+01:00",
+      "last_healthy_at": "2026-12-17T15:24:03.616780+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616780+01:00",
       "main_last": 0,
       "review_last": 0,
       "unique_last": 0
     },
     "letemps": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778109+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778109+01:00",
+      "updated_at": "2026-12-17T15:24:03.616790+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616790+01:00",
       "last_status": "filtered",
-      "duration_ms": 1280,
+      "duration_ms": 1040,
       "source_field": "Le Temps Emploi",
       "raw_last": 6,
-      "last_healthy_at": "2026-12-17T02:00:26.778109+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778109+01:00",
+      "last_healthy_at": "2026-12-17T15:24:03.616790+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616790+01:00",
       "main_last": 0,
       "review_last": 0,
       "unique_last": 0
     },
     "adzuna": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778117+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778117+01:00",
+      "updated_at": "2026-12-17T15:24:03.616795+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616795+01:00",
       "last_status": "disabled",
       "duration_ms": 0,
       "last_error": "Adzuna : identifiants absents (ADZUNA_ID/ADZUNA_KEY) — source ignorée",
@@ -127,8 +126,8 @@
     },
     "linkedin_alert_emails": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778122+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778122+01:00",
+      "updated_at": "2026-12-17T15:24:03.616802+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616802+01:00",
       "last_status": "disabled",
       "duration_ms": 0,
       "last_error": "Alertes LinkedIn par email : configuration absente — source ignorée",
@@ -140,66 +139,66 @@
     },
     "bibliosuisse": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778113+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778113+01:00",
+      "updated_at": "2026-12-17T15:24:03.616808+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616808+01:00",
       "last_status": "filtered",
-      "duration_ms": 1554,
+      "duration_ms": 1335,
       "source_field": "bibliosuisse.ch",
       "raw_last": 1,
-      "last_healthy_at": "2026-12-17T02:00:26.778113+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778113+01:00",
+      "last_healthy_at": "2026-12-17T15:24:03.616808+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616808+01:00",
       "main_last": 0,
       "review_last": 0,
       "unique_last": 0
     },
     "educh": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778126+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778126+01:00",
+      "updated_at": "2026-12-17T15:24:03.616813+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616813+01:00",
       "last_status": "filtered",
-      "duration_ms": 3013,
+      "duration_ms": 2900,
       "source_field": "educh.ch",
-      "raw_last": 132,
-      "last_healthy_at": "2026-12-17T02:00:26.778126+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778126+01:00",
+      "raw_last": 131,
+      "last_healthy_at": "2026-12-17T15:24:03.616813+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616813+01:00",
       "main_last": 0,
       "review_last": 0,
       "unique_last": 0
     },
     "cern": {
-      "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778130+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778130+01:00",
-      "last_status": "filtered",
-      "duration_ms": 1051,
+      "last": 1,
+      "updated_at": "2026-12-17T15:24:03.616818+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616818+01:00",
+      "last_status": "ok",
+      "duration_ms": 1149,
       "source_field": "careers.cern",
-      "raw_last": 116,
-      "last_healthy_at": "2026-12-17T02:00:26.778130+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778130+01:00",
+      "raw_last": 118,
+      "last_healthy_at": "2026-12-17T15:24:03.616818+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616818+01:00",
       "main_last": 0,
-      "review_last": 0,
-      "unique_last": 0
+      "review_last": 1,
+      "unique_last": 1
     },
     "icrc": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778133+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778133+01:00",
+      "updated_at": "2026-12-17T15:24:03.616823+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616823+01:00",
       "last_status": "filtered",
-      "duration_ms": 2245,
+      "duration_ms": 1544,
       "source_field": "careers.icrc.org",
       "raw_last": 15,
-      "last_healthy_at": "2026-12-17T02:00:26.778133+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778133+01:00",
+      "last_healthy_at": "2026-12-17T15:24:03.616823+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616823+01:00",
       "main_last": 0,
       "review_last": 0,
       "unique_last": 0
     },
     "unicef": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778162+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778162+01:00",
+      "updated_at": "2026-12-17T15:24:03.616828+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616828+01:00",
       "last_status": "warning",
-      "duration_ms": 305,
+      "duration_ms": 473,
       "source_field": "jobs.unicef.org",
       "raw_last": 0,
       "last_healthy_at": "2026-11-10T16:38:16.208007+01:00",
@@ -211,10 +210,10 @@
     },
     "wipo": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778174+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778174+01:00",
+      "updated_at": "2026-12-17T15:24:03.616882+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616882+01:00",
       "last_status": "empty",
-      "duration_ms": 5750,
+      "duration_ms": 5477,
       "source_field": "wipo.taleo.net",
       "raw_last": 0,
       "main_last": 0,
@@ -223,22 +222,22 @@
     },
     "sig": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778181+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778181+01:00",
+      "updated_at": "2026-12-17T15:24:03.616835+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616835+01:00",
       "last_status": "filtered",
-      "duration_ms": 2613,
+      "duration_ms": 2132,
       "source_field": "jobs.sig-ge.ch",
       "raw_last": 10,
-      "last_healthy_at": "2026-12-17T02:00:26.778181+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778181+01:00",
+      "last_healthy_at": "2026-12-17T15:24:03.616835+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616835+01:00",
       "main_last": 0,
       "review_last": 0,
       "unique_last": 0
     },
     "reliefweb": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778178+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778178+01:00",
+      "updated_at": "2026-12-17T15:24:03.616872+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616872+01:00",
       "last_status": "disabled",
       "duration_ms": 0,
       "last_error": "ReliefWeb : RELIEFWEB_APPNAME pré-approuvé absent — source ignorée",
@@ -250,10 +249,10 @@
     },
     "wto": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778185+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778185+01:00",
+      "updated_at": "2026-12-17T15:24:03.616877+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616877+01:00",
       "last_status": "empty",
-      "duration_ms": 1075,
+      "duration_ms": 719,
       "source_field": "wto.org",
       "raw_last": 0,
       "last_healthy_at": "2026-11-29T01:38:48.381335+01:00",
@@ -264,38 +263,39 @@
     },
     "cinfo": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778188+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778188+01:00",
-      "last_status": "filtered",
-      "duration_ms": 2074,
+      "updated_at": "2026-12-17T15:24:03.616891+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616891+01:00",
+      "last_status": "warning",
+      "duration_ms": 27856,
       "source_field": "cinfo.ch",
-      "raw_last": 113,
+      "raw_last": 0,
       "last_healthy_at": "2026-12-17T02:00:26.778188+01:00",
       "last_success_at": "2026-12-17T02:00:26.778188+01:00",
       "main_last": 0,
       "review_last": 0,
-      "unique_last": 0
+      "unique_last": 0,
+      "last_error": "Erreur fetch https://www.cinfo.ch/fr/jobs (tentative 1): 502 Server Error: Bad Gateway for url: https://www.cinfo.ch/fr/jobs | Erreur fetch https://www.cinfo.ch/fr/jobs (tentative 2): 502 Server Error: Bad Gateway for url: https://www.cinfo.ch/fr/jobs | Erreur fetch https://www.cinfo.ch/fr/jobs (tentative 3): 502 Server Error: Bad Gateway for url: https://www.cinfo.ch/fr/jobs"
     },
     "configured_ats": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778137+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778137+01:00",
+      "updated_at": "2026-12-17T15:24:03.616842+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616842+01:00",
       "last_status": "filtered",
-      "duration_ms": 7301,
+      "duration_ms": 5851,
       "source_field": "Portails ATS directs",
-      "raw_last": 202,
-      "last_healthy_at": "2026-12-17T02:00:26.778137+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778137+01:00",
+      "raw_last": 211,
+      "last_healthy_at": "2026-12-17T15:24:03.616842+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616842+01:00",
       "main_last": 0,
       "review_last": 0,
       "unique_last": 0
     },
     "ats_lombard odier": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778142+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778142+01:00",
+      "updated_at": "2026-12-17T15:24:03.616847+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616847+01:00",
       "last_status": "error",
-      "duration_ms": 541,
+      "duration_ms": 369,
       "source_field": "careers.lombardodier.com",
       "raw_last": 0,
       "last_healthy_at": "2026-11-29T17:19:52.787286+01:00",
@@ -307,52 +307,52 @@
     },
     "ats_vitol": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778147+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778147+01:00",
+      "updated_at": "2026-12-17T15:24:03.616853+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616853+01:00",
       "last_status": "filtered",
-      "duration_ms": 291,
+      "duration_ms": 384,
       "source_field": "careers.vitol.com",
       "raw_last": 35,
-      "last_healthy_at": "2026-12-17T02:00:26.778147+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778147+01:00",
+      "last_healthy_at": "2026-12-17T15:24:03.616853+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616853+01:00",
       "main_last": 0,
       "review_last": 0,
       "unique_last": 0
     },
     "ats_hopitaux universitaires de geneve": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778150+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778150+01:00",
+      "updated_at": "2026-12-17T15:24:03.616858+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616858+01:00",
       "last_status": "filtered",
-      "duration_ms": 1000,
+      "duration_ms": 884,
       "source_field": "careers.hug.ch",
-      "raw_last": 71,
-      "last_healthy_at": "2026-12-17T02:00:26.778150+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778150+01:00",
+      "raw_last": 80,
+      "last_healthy_at": "2026-12-17T15:24:03.616858+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616858+01:00",
       "main_last": 0,
       "review_last": 0,
       "unique_last": 0
     },
     "ats_union internationale des telecommunications": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778154+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778154+01:00",
+      "updated_at": "2026-12-17T15:24:03.616863+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616863+01:00",
       "last_status": "filtered",
-      "duration_ms": 3001,
+      "duration_ms": 2103,
       "source_field": "jobs.itu.int",
       "raw_last": 96,
-      "last_healthy_at": "2026-12-17T02:00:26.778154+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778154+01:00",
+      "last_healthy_at": "2026-12-17T15:24:03.616863+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616863+01:00",
       "main_last": 0,
       "review_last": 0,
       "unique_last": 0
     },
     "ats_organisation internationale du travail": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778157+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778157+01:00",
+      "updated_at": "2026-12-17T15:24:03.616867+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616867+01:00",
       "last_status": "empty",
-      "duration_ms": 2469,
+      "duration_ms": 2112,
       "source_field": "jobs.ilo.org",
       "raw_last": 0,
       "main_last": 0,
@@ -361,52 +361,52 @@
     },
     "educa": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778192+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778192+01:00",
+      "updated_at": "2026-12-17T15:24:03.616887+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616887+01:00",
       "last_status": "filtered",
-      "duration_ms": 17203,
+      "duration_ms": 16306,
       "source_field": "recrutement.hesge.ch",
       "raw_last": 6,
-      "last_healthy_at": "2026-12-17T02:00:26.778192+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778192+01:00",
+      "last_healthy_at": "2026-12-17T15:24:03.616887+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616887+01:00",
       "main_last": 0,
       "review_last": 0,
       "unique_last": 0
     },
     "jobscout24": {
-      "last": 6,
-      "updated_at": "2026-12-17T02:00:26.778197+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778197+01:00",
+      "last": 5,
+      "updated_at": "2026-12-17T15:24:03.616905+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616905+01:00",
       "last_status": "ok",
-      "duration_ms": 65339,
+      "duration_ms": 61691,
       "source_field": "jobscout24.ch",
       "raw_last": 607,
-      "last_healthy_at": "2026-12-17T02:00:26.778197+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778197+01:00",
-      "main_last": 6,
+      "last_healthy_at": "2026-12-17T15:24:03.616905+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616905+01:00",
+      "main_last": 5,
       "review_last": 0,
       "unique_last": 2
     },
     "jobup": {
       "last": 4,
-      "updated_at": "2026-12-17T02:00:26.778201+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778201+01:00",
+      "updated_at": "2026-12-17T15:24:03.616900+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616900+01:00",
       "last_status": "ok",
-      "duration_ms": 65483,
+      "duration_ms": 61533,
       "source_field": "jobup.ch",
-      "raw_last": 990,
-      "last_healthy_at": "2026-12-17T02:00:26.778201+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778201+01:00",
+      "raw_last": 979,
+      "last_healthy_at": "2026-12-17T15:24:03.616900+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616900+01:00",
       "main_last": 4,
       "review_last": 0,
       "unique_last": 3
     },
     "myscience": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778205+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778205+01:00",
+      "updated_at": "2026-12-17T15:24:03.616910+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616910+01:00",
       "last_status": "empty",
-      "duration_ms": 74057,
+      "duration_ms": 72175,
       "source_field": "myscience.ch",
       "main_last": 0,
       "review_last": 0,
@@ -417,8 +417,8 @@
     },
     "indeed_pw": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778208+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778208+01:00",
+      "updated_at": "2026-12-17T15:24:03.616915+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616915+01:00",
       "last_status": "disabled",
       "duration_ms": 0,
       "source_field": "Indeed CH",
@@ -429,24 +429,24 @@
     },
     "jobs_ch_pw": {
       "last": 4,
-      "updated_at": "2026-12-17T02:00:26.778212+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778212+01:00",
+      "updated_at": "2026-12-17T15:24:03.616920+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616920+01:00",
       "last_status": "ok",
-      "duration_ms": 83546,
+      "duration_ms": 86630,
       "source_field": "jobs.ch",
-      "raw_last": 563,
-      "last_healthy_at": "2026-12-17T02:00:26.778212+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778212+01:00",
+      "raw_last": 568,
+      "last_healthy_at": "2026-12-17T15:24:03.616920+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616920+01:00",
       "main_last": 4,
       "review_last": 0,
-      "unique_last": 2
+      "unique_last": 1
     },
     "who": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778216+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778216+01:00",
+      "updated_at": "2026-12-17T15:24:03.616925+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616925+01:00",
       "last_status": "empty",
-      "duration_ms": 1484,
+      "duration_ms": 1070,
       "source_field": "careers.who.int",
       "raw_last": 0,
       "main_last": 0,
@@ -455,24 +455,24 @@
     },
     "pictet": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778220+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778220+01:00",
+      "updated_at": "2026-12-17T15:24:03.616930+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616930+01:00",
       "last_status": "filtered",
-      "duration_ms": 4485,
+      "duration_ms": 3260,
       "source_field": "careers.pictet.com",
-      "raw_last": 6,
-      "last_healthy_at": "2026-12-17T02:00:26.778220+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778220+01:00",
+      "raw_last": 5,
+      "last_healthy_at": "2026-12-17T15:24:03.616930+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616930+01:00",
       "main_last": 0,
       "review_last": 0,
       "unique_last": 0
     },
     "tpg": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778224+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778224+01:00",
+      "updated_at": "2026-12-17T15:24:03.616935+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616935+01:00",
       "last_status": "disabled",
-      "duration_ms": 825,
+      "duration_ms": 935,
       "source_field": "tpg.ch",
       "raw_last": 0,
       "main_last": 0,
@@ -482,10 +482,10 @@
     },
     "un_geneva": {
       "last": 0,
-      "updated_at": "2026-12-17T02:00:26.778228+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778228+01:00",
+      "updated_at": "2026-12-17T15:24:03.616940+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616940+01:00",
       "last_status": "empty",
-      "duration_ms": 2348,
+      "duration_ms": 1499,
       "source_field": "careers.un.org",
       "raw_last": 0,
       "main_last": 0,
@@ -496,14 +496,14 @@
     },
     "cagi": {
       "last": 1,
-      "updated_at": "2026-12-17T02:00:26.778232+01:00",
-      "last_run_at": "2026-12-17T02:00:26.778232+01:00",
+      "updated_at": "2026-12-17T15:24:03.616944+01:00",
+      "last_run_at": "2026-12-17T15:24:03.616944+01:00",
       "last_status": "ok",
-      "duration_ms": 6871,
+      "duration_ms": 5947,
       "source_field": "jobs.cagi.ch",
       "raw_last": 23,
-      "last_healthy_at": "2026-12-17T02:00:26.778232+01:00",
-      "last_success_at": "2026-12-17T02:00:26.778232+01:00",
+      "last_healthy_at": "2026-12-17T15:24:03.616944+01:00",
+      "last_success_at": "2026-12-17T15:24:03.616944+01:00",
       "main_last": 1,
       "review_last": 0,
       "unique_last": 1
@@ -546,7 +546,7 @@
       "max": 22
     },
     "jobs.ch::communications officer": {
-      "last": 9,
+      "last": 10,
       "zero_runs": 0,
       "max": 20
     },
@@ -621,12 +621,12 @@
       "max": 20
     },
     "jobs.ch::public relations": {
-      "last": 10,
+      "last": 13,
       "zero_runs": 0,
       "max": 21
     },
     "jobs.ch::publications officer": {
-      "last": 8,
+      "last": 9,
       "zero_runs": 0,
       "max": 20
     },
@@ -707,7 +707,7 @@
     },
     "jobscout24.ch::copywriter": {
       "last": 0,
-      "zero_runs": 26,
+      "zero_runs": 27,
       "max": 3
     },
     "jobscout24.ch::correcteur": {
@@ -821,7 +821,7 @@
       "max": 21
     },
     "jobup.ch::archiviste": {
-      "last": 41,
+      "last": 39,
       "zero_runs": 0,
       "max": 41
     },
@@ -846,7 +846,7 @@
       "max": 44
     },
     "jobup.ch::chargé de projet culturel": {
-      "last": 43,
+      "last": 41,
       "zero_runs": 0,
       "max": 43
     },
@@ -861,17 +861,17 @@
       "max": 24
     },
     "jobup.ch::copywriter": {
-      "last": 10,
+      "last": 11,
       "zero_runs": 0,
       "max": 14
     },
     "jobup.ch::correcteur": {
-      "last": 41,
+      "last": 39,
       "zero_runs": 0,
       "max": 42
     },
     "jobup.ch::documentaliste": {
-      "last": 37,
+      "last": 35,
       "zero_runs": 0,
       "max": 37
     },
@@ -886,7 +886,7 @@
       "max": 25
     },
     "jobup.ch::journaliste": {
-      "last": 27,
+      "last": 26,
       "zero_runs": 0,
       "max": 30
     },
@@ -906,7 +906,7 @@
       "max": 29
     },
     "jobup.ch::médiateur culturel": {
-      "last": 37,
+      "last": 35,
       "zero_runs": 0,
       "max": 42
     },
@@ -916,7 +916,7 @@
       "max": 43
     },
     "jobup.ch::professeur de lettres": {
-      "last": 42,
+      "last": 41,
       "zero_runs": 0,
       "max": 44
     },
@@ -936,7 +936,7 @@
       "max": 23
     },
     "jobup.ch::publications officer": {
-      "last": 15,
+      "last": 16,
       "zero_runs": 0,
       "max": 18
     },
@@ -946,7 +946,7 @@
       "max": 29
     },
     "jobup.ch::relations publiques": {
-      "last": 43,
+      "last": 42,
       "zero_runs": 0,
       "max": 43
     },
@@ -956,7 +956,7 @@
       "max": 38
     },
     "jobup.ch::rédacteur": {
-      "last": 19,
+      "last": 20,
       "zero_runs": 0,
       "max": 22
     },
@@ -966,7 +966,7 @@
       "max": 35
     },
     "jobup.ch::traducteur": {
-      "last": 35,
+      "last": 34,
       "zero_runs": 0,
       "max": 36
     },
@@ -978,12 +978,12 @@
   },
   "rejections": {
     "counts": {
-      "aucun_signal_metier_dans_titre": 285,
-      "langue_non_prise_en_charge": 117,
-      "lieu_hors_zone_dans_titre": 124,
+      "aucun_signal_metier_dans_titre": 293,
+      "langue_non_prise_en_charge": 97,
+      "lieu_hors_zone_dans_titre": 133,
       "lieu_hors_zone_ou_inconnu": 24,
-      "metier_exclu_dans_titre": 435,
-      "pertinence_insuffisante": 587
+      "metier_exclu_dans_titre": 466,
+      "pertinence_insuffisante": 567
     },
     "by_source": {
       "Le Temps Emploi": {
@@ -996,21 +996,20 @@
         "langue_non_prise_en_charge": 1
       },
       "careers.cern": {
-        "aucun_signal_metier_dans_titre": 15,
+        "aucun_signal_metier_dans_titre": 14,
         "metier_exclu_dans_titre": 13,
-        "pertinence_insuffisante": 55
+        "pertinence_insuffisante": 57
       },
       "careers.hug.ch": {
         "aucun_signal_metier_dans_titre": 8,
-        "metier_exclu_dans_titre": 38,
-        "pertinence_insuffisante": 25
+        "metier_exclu_dans_titre": 45,
+        "pertinence_insuffisante": 27
       },
       "careers.icrc.org": {
         "aucun_signal_metier_dans_titre": 1,
         "pertinence_insuffisante": 4
       },
       "careers.pictet.com": {
-        "aucun_signal_metier_dans_titre": 1,
         "pertinence_insuffisante": 5
       },
       "careers.vitol.com": {
@@ -1019,32 +1018,35 @@
         "metier_exclu_dans_titre": 1,
         "pertinence_insuffisante": 22
       },
-      "cinfo.ch": {
-        "pertinence_insuffisante": 61
-      },
       "ecolint.ch": {
         "pertinence_insuffisante": 1
       },
       "educh.ch": {
         "aucun_signal_metier_dans_titre": 16,
         "lieu_hors_zone_dans_titre": 6,
-        "metier_exclu_dans_titre": 34,
+        "metier_exclu_dans_titre": 32,
         "pertinence_insuffisante": 43
+      },
+      "ge.ch": {
+        "aucun_signal_metier_dans_titre": 23,
+        "langue_non_prise_en_charge": 1,
+        "metier_exclu_dans_titre": 35,
+        "pertinence_insuffisante": 34
       },
       "geneve.ch": {
         "aucun_signal_metier_dans_titre": 5,
         "metier_exclu_dans_titre": 3,
-        "pertinence_insuffisante": 6
+        "pertinence_insuffisante": 7
       },
       "jobs.cagi.ch": {
         "aucun_signal_metier_dans_titre": 10,
         "pertinence_insuffisante": 12
       },
       "jobs.ch": {
-        "aucun_signal_metier_dans_titre": 77,
+        "aucun_signal_metier_dans_titre": 71,
         "lieu_hors_zone_dans_titre": 14,
-        "metier_exclu_dans_titre": 99,
-        "pertinence_insuffisante": 75
+        "metier_exclu_dans_titre": 95,
+        "pertinence_insuffisante": 82
       },
       "jobs.itu.int": {
         "aucun_signal_metier_dans_titre": 3,
@@ -1062,23 +1064,23 @@
         "pertinence_insuffisante": 39
       },
       "jobscout24.ch": {
-        "aucun_signal_metier_dans_titre": 6,
-        "langue_non_prise_en_charge": 106,
-        "lieu_hors_zone_dans_titre": 56,
-        "metier_exclu_dans_titre": 6,
-        "pertinence_insuffisante": 63
+        "aucun_signal_metier_dans_titre": 5,
+        "langue_non_prise_en_charge": 85,
+        "lieu_hors_zone_dans_titre": 61,
+        "metier_exclu_dans_titre": 9,
+        "pertinence_insuffisante": 61
       },
       "jobup.ch": {
-        "aucun_signal_metier_dans_titre": 134,
+        "aucun_signal_metier_dans_titre": 128,
         "langue_non_prise_en_charge": 1,
-        "lieu_hors_zone_dans_titre": 33,
-        "metier_exclu_dans_titre": 229,
-        "pertinence_insuffisante": 130
+        "lieu_hors_zone_dans_titre": 36,
+        "metier_exclu_dans_titre": 221,
+        "pertinence_insuffisante": 128
       },
       "museums.ch": {
         "langue_non_prise_en_charge": 6,
-        "lieu_hors_zone_dans_titre": 4,
-        "pertinence_insuffisante": 10
+        "lieu_hors_zone_dans_titre": 5,
+        "pertinence_insuffisante": 9
       },
       "nyon.ch": {
         "pertinence_insuffisante": 13
